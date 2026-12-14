@@ -117,7 +117,7 @@ export default function Navbar() {
           <Link to="/contact" onClick={close}>Contact Us</Link>
         </div>
         <div className="mobile-nav-footer">
-          <a href="tel:+16476699339">+1 (647) 669-9339</a>
+          <a href="tel:+19052642000">+1 (905) 264-2000</a>
           <a href="mailto:info@humorestorations.ca">info@humorestorations.ca</a>
         </div>
       </div>

@@ -17,7 +17,6 @@ const TRAINING = [
 
 const ACCREDITATIONS = [
   { img: IMG.accredWsps, alt: 'Workplace Safety & Prevention Services', href: 'https://www.wsps.ca' },
-  { img: IMG.accredSwa, alt: 'Scaffold & Access Industry Association', href: 'https://www.swa.ca' },
   { img: IMG.accredIhsa, alt: 'IHSA - Infrastructure Health & Safety Association', href: 'https://www.ihsa.ca' },
   { img: IMG.accredWsib, alt: 'WSIB Ontario', href: 'https://www.wsib.ca' },
 ]
@@ -116,16 +115,16 @@ export default function Safety() {
               <div className="section-label">Our People</div>
               <h2 className="section-title">Led by Experience</h2>
               <p>
-                Under the leadership of President <strong>Hurshid Ashurov</strong>, Humo
+                Under the direction of an experienced leadership team, Humo
                 Restorations has cultivated a team of highly skilled professionals who share
                 a collective commitment to precision, safety, and quality craftsmanship.
               </p>
               <p>
-                Hurshid brings hands-on expertise in building envelope restoration,
-                structural concrete repair, and waterproofing systems. His leadership
-                ensures that every project is executed with the same standard of excellence
-                that has earned Humo the trust of general contractors, property managers,
-                and building consultants across Ontario.
+                Our leadership brings hands-on expertise in building envelope restoration,
+                structural concrete repair, and waterproofing systems, ensuring that every
+                project is executed with the same standard of excellence that has earned Humo
+                the trust of general contractors, property managers, and building consultants
+                across Ontario.
               </p>
               <p>
                 From project managers to skilled tradespeople, every member of our crew is

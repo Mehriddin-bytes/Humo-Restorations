@@ -24,7 +24,6 @@ export const IMG = {
   car4: '/images/PHOTO-2025-10-06-18-53-22-2.jpg',
   car5: '/images/a1c47c99-75c5-4157-bd32-9d4741638d1d.JPG',
   accredWsps: '/images/wsps.png',
-  accredSwa: '/images/swa.jpg',
   accredIhsa: '/images/ihsa.jpg',
   accredWsib: '/images/wsib.svg',
 }

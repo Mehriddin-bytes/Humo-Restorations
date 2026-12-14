@@ -205,9 +205,6 @@ export default function Home() {
             <a href="https://www.wsps.ca" target="_blank" rel="noopener noreferrer" className="accred-card accred-wsps">
               <img src={IMG.accredWsps} alt="Workplace Safety & Prevention Services" />
             </a>
-            <a href="https://www.swa.ca" target="_blank" rel="noopener noreferrer" className="accred-card">
-              <img src={IMG.accredSwa} alt="Scaffold & Access Industry Association" />
-            </a>
             <a href="https://www.ihsa.ca" target="_blank" rel="noopener noreferrer" className="accred-card">
               <img src={IMG.accredIhsa} alt="IHSA - Infrastructure Health & Safety Association" />
             </a>
@@ -230,7 +227,7 @@ export default function Home() {
                 who are passionate about quality, safety, and innovation.
               </p>
               <p>
-                Led by President <strong>Hurshid Ashurov</strong>, our crew brings deep expertise
+                Led by a seasoned leadership team, our crew brings deep expertise
                 in building envelope restoration, structural concrete repair, and waterproofing
                 systems. Every team member approaches each project with precision, integrity, and
                 a commitment to exceeding expectations.
